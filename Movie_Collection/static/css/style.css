@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+    background-color: #f4f6fb;
+
+    color: #252525;
+}
+
+
+/* Header */
+
+.hero {
+    padding: 55px 20px;
+
+    text-align: center;
+
+    color: white;
+
+    background-color: #5b2c6f;
+}
+
+.hero h1 {
+    margin: 0;
+
+    font-size: 42px;
+}
+
+.hero p {
+    margin-top: 15px;
+
+    font-size: 19px;
+}
+
+
+/* Main */
+
+main {
+    width: 1100px;
+
+    max-width: 90%;
+
+    margin: 40px auto;
+}
+
+main h2 {
+    text-align: center;
+
+    font-size: 30px;
+
+    color: #5b2c6f;
+}
+
+.movie-count {
+    text-align: center;
+
+    font-size: 17px;
+
+    color: #666666;
+}
+
+
+/* Movie Cards */
+
+.movie-container {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-top: 30px;
+}
+
+.movie-card {
+    width: 280px;
+
+    padding: 25px;
+
+    background-color: white;
+
+    border-radius: 18px;
+
+    box-shadow: 0 6px 18px
+        rgba(0, 0, 0, 0.12);
+
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-8px);
+}
+
+.movie-card h3 {
+    margin-top: 0;
+
+    color: #5b2c6f;
+
+    font-size: 23px;
+}
+
+.movie-card p {
+    line-height: 1.6;
+}
+
+
+/* Movie Status */
+
+.available {
+    display: inline-block;
+
+    padding: 8px 14px;
+
+    border-radius: 20px;
+
+    color: white;
+
+    background-color: #278b57;
+
+    font-weight: bold;
+}
+
+.not-available {
+    display: inline-block;
+
+    padding: 8px 14px;
+
+    border-radius: 20px;
+
+    color: white;
+
+    background-color: #c0392b;
+
+    font-weight: bold;
+}
+
+
+/* Footer */
+
+footer {
+    padding: 22px;
+
+    text-align: center;
+
+    color: white;
+
+    background-color: #5b2c6f;
+}
+
+footer p {
+    margin: 0;
+}
